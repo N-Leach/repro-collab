@@ -1,6 +1,6 @@
 # Replication of Classic Psychophysical Research on Size Discrimination
 
-## Study Overview
+## Study Overview....
 
 Psychophysics is the scientific study of the relationship between physical stimuli (like light, sound, or size) and our psychological perception of them.
 A fundamental question in this field is: when something in the world changes by a certain amount, how much does our perception of it change?
@@ -38,11 +38,10 @@ Based on the theoretical framework and prior observations, we predict:
 
 ### Participants
 
-Five participants with normal or corrected-to-normal vision will complete the study.
+18 participants with normal or corrected-to-normal vision will complete the study.
 
 ### Materials
 
-- **Tachistoscope**: A device that presents visual stimuli for precisely controlled durations
 - **Stimuli**: Black squares on a white background
   - Reference square: 9.00 sq.mm (constant)
   - Comparison squares: 39 different sizes ranging from 8.00 to 15.00 sq.mm
@@ -50,7 +49,7 @@ Five participants with normal or corrected-to-normal vision will complete the st
 
 ### Procedure
 
-1. Participants sit at a comfortable viewing distance from the tachistoscope
+1. Participants sit at a comfortable viewing distance from the browser
 2. On each trial:
    - Two squares appear simultaneously (reference and comparison)
    - The participant judges which square is larger by pressing a corresponding button
@@ -58,9 +57,8 @@ Five participants with normal or corrected-to-normal vision will complete the st
    - The stimuli remain visible until a response is made
 3. Trial distribution:
    - 200 trials for comparison sizes very close to the reference (hardest discriminations)
-   - 100 trials for intermediate differences
    - 50 trials for the largest differences (easiest discriminations)
-   - Total: approximately 6,850 trials per participant
+   - Total: approximately 25 trials per participant
 4. Sessions last approximately one hour, with regular breaks to prevent fatigue
 
 ### Key Measurements
@@ -78,6 +76,7 @@ For each participant individually:
 1. Calculate median discrimination times for each stimulus difference
 2. Plot median discrimination time (y-axis) against stimulus difference in sq.mm (x-axis)
 3. Use hyperbolic coordinates to test whether the data follow the predicted reciprocal function
+4. Inc:something clever 
 
 ### Visual Inspection Criteria
 
